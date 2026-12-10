@@ -6,9 +6,9 @@ services:
     staticPublishPath: .
     pullRequestPreviewsEnabled: true
     routes:
-      - type: rewrite
+      - type: redirect
         source: /SOS
-        destination: /SOS/index.html
+        destination: /SOS/
     headers:
       - path: /*
         name: X-Frame-Options
