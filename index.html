@@ -57,14 +57,13 @@
   /* Contest announcement above the sticky navigation. */
   .contest-link { display:flex; align-items:center; justify-content:center; gap:10px; min-height:40px; padding:6px 16px; background:#fcf0f1; color:#a31621; border-bottom:1px solid #efd4d7; font-size:14px; text-align:center; line-height:1.4; }
   .contest-copy { display:flex; flex-wrap:wrap; justify-content:center; gap:2px 12px; }
-  .contest-icon { display:grid; place-items:center; flex:none; width:27px; height:27px; border-radius:50%; background:#a31621; }
-  .contest-icon::before {
+  .contest-flag { display:grid; place-items:center; flex:none; width:30px; height:30px; border-radius:6px; background:#a31621; }
+  .contest-flag::before {
     content:"";
-    width:21px;
-    height:9px;
+    width:25px;
+    height:25px;
     background:#fff;
-    clip-path:polygon(0 13%, 29% 13%, 43% 31%, 62% 31%, 69% 17%, 100% 17%, 100% 43%, 70% 43%, 63% 57%, 43% 57%, 29% 86%, 0 86%);
-    transform:rotate(-24deg);
+    clip-path:path("M4.4 21.8 12.1 3.7Q12.5 2.8 13.4 3.2T13.9 4.4L6.2 22.6Q5.8 23.5 4.9 23.1T4.4 21.8Z M12.6 5.3C16.9 2.6 20.1 6.8 23.7 4.8L19.8 14C16.1 16 13 11.8 8.7 14.5Z");
   }
   .contest-link strong { text-decoration:underline; text-underline-offset:3px; }
   .contest-link:hover { background:#f8e2e5; }
@@ -220,7 +219,7 @@
 <div style="min-height:100vh; display:flex; flex-direction:column;">
 
   <a class="contest-link" href="/SOS/">
-    <span class="contest-icon" aria-hidden="true"></span>
+    <span class="contest-flag" aria-hidden="true"></span>
     <span class="contest-copy">
       <strong>Showcase of Spins</strong>
       <span>Winter guard contest <span aria-hidden="true">·</span> <time datetime="2027-01-23">January 23, 2027</time></span>
