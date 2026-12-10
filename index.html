@@ -57,20 +57,14 @@
   /* Contest announcement above the sticky navigation. */
   .contest-link { display:flex; align-items:center; justify-content:center; gap:10px; min-height:40px; padding:6px 16px; background:#fcf0f1; color:#a31621; border-bottom:1px solid #efd4d7; font-size:14px; text-align:center; line-height:1.4; }
   .contest-copy { display:flex; flex-wrap:wrap; justify-content:center; gap:2px 12px; }
-  .contest-flag { display:grid; place-items:center; flex:none; width:30px; height:30px; border-radius:6px; background:#a31621; }
-  .contest-flag::before {
-    content:"";
-    width:25px;
-    height:25px;
-    background:#fff;
-    clip-path:path("M4.4 21.8 12.1 3.7Q12.5 2.8 13.4 3.2T13.9 4.4L6.2 22.6Q5.8 23.5 4.9 23.1T4.4 21.8Z M12.6 5.3C16.9 2.6 20.1 6.8 23.7 4.8L19.8 14C16.1 16 13 11.8 8.7 14.5Z");
-  }
+  .contest-mark { display:block; flex:none; width:42px; height:42px; }
   .contest-link strong { text-decoration:underline; text-underline-offset:3px; }
   .contest-link:hover { background:#f8e2e5; }
   .contest-link:focus-visible { outline:2px solid currentColor; outline-offset:-4px; }
   @media (max-width:480px) {
     .contest-link { padding-inline:12px; font-size:13px; text-align:left; }
     .contest-copy { justify-content:flex-start; }
+    .contest-mark { width:38px; height:38px; }
   }
   .show-track { display:flex; gap:16px; padding-right:16px; width:max-content; animation:emMarquee 44s linear infinite; animation-play-state:paused; }
 
@@ -219,7 +213,7 @@
 <div style="min-height:100vh; display:flex; flex-direction:column;">
 
   <a class="contest-link" href="/SOS/">
-    <span class="contest-flag" aria-hidden="true"></span>
+    <img class="contest-mark" src="/SOS/crew-logo-160.png" width="42" height="42" alt="">
     <span class="contest-copy">
       <strong>Showcase of Spins</strong>
       <span>Winter guard contest <span aria-hidden="true">·</span> <time datetime="2027-01-23">January 23, 2027</time></span>
