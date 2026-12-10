@@ -55,10 +55,24 @@
   @keyframes emRise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 
   /* Contest announcement above the sticky navigation. */
-  .contest-link { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:2px 12px; min-height:40px; padding:8px 16px; background:#fcf0f1; color:#a31621; border-bottom:1px solid #efd4d7; font-size:14px; text-align:center; line-height:1.4; }
+  .contest-link { display:flex; align-items:center; justify-content:center; gap:10px; min-height:40px; padding:6px 16px; background:#fcf0f1; color:#a31621; border-bottom:1px solid #efd4d7; font-size:14px; text-align:center; line-height:1.4; }
+  .contest-copy { display:flex; flex-wrap:wrap; justify-content:center; gap:2px 12px; }
+  .contest-icon { display:grid; place-items:center; flex:none; width:27px; height:27px; border-radius:50%; background:#a31621; }
+  .contest-icon::before {
+    content:"";
+    width:21px;
+    height:9px;
+    background:#fff;
+    clip-path:polygon(0 13%, 29% 13%, 43% 31%, 62% 31%, 69% 17%, 100% 17%, 100% 43%, 70% 43%, 63% 57%, 43% 57%, 29% 86%, 0 86%);
+    transform:rotate(-24deg);
+  }
   .contest-link strong { text-decoration:underline; text-underline-offset:3px; }
   .contest-link:hover { background:#f8e2e5; }
   .contest-link:focus-visible { outline:2px solid currentColor; outline-offset:-4px; }
+  @media (max-width:480px) {
+    .contest-link { padding-inline:12px; font-size:13px; text-align:left; }
+    .contest-copy { justify-content:flex-start; }
+  }
   .show-track { display:flex; gap:16px; padding-right:16px; width:max-content; animation:emMarquee 44s linear infinite; animation-play-state:paused; }
 
   /* Honour reduced motion for page animations. */
@@ -206,8 +220,11 @@
 <div style="min-height:100vh; display:flex; flex-direction:column;">
 
   <a class="contest-link" href="/SOS/">
-    <strong>Showcase of Spins</strong>
-    <span>Winter guard contest <span aria-hidden="true">·</span> <time datetime="2027-01-23">January 23, 2027</time></span>
+    <span class="contest-icon" aria-hidden="true"></span>
+    <span class="contest-copy">
+      <strong>Showcase of Spins</strong>
+      <span>Winter guard contest <span aria-hidden="true">·</span> <time datetime="2027-01-23">January 23, 2027</time></span>
+    </span>
   </a>
 
   <!-- ===== HEADER / NAV ===== -->
